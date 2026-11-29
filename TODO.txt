@@ -1,0 +1,11 @@
+problem:
+
+extract:
+& fasola &
+(18);
+Rozwiazanie - output tworzony w ten sposob ze dzielenie na akapity, nastepnie wyodrebnianie naglowka akapitu - pierwssza linia. nastepna linia to caly wpis
+
+Zarzadzanie modelami - po prostu plik - wskazanie np przez > i bedzie jako pierwszy a pozniej po kolei z listy z pominieciem tych, ktore oznaczone sa przez #
+Usuniecie opcji wprowadzania przez komende
+
+

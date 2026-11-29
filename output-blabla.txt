@@ -1,8 +1,94 @@
-24
+29n
+[05:00] obudzenie, sympramol
+[05:00] banany 2szt, chałwa (węglowodany 48%, miazga sezamowa 50%) 100g
+[06:00] drzemka
+[09:00] obudzenie
+[10:00] wstanie, kawa i 20g śmietanki 36%
+
+28so
+[06:15] obudzenie, sympramol
+[06:30] wstanie
+[06:45] kawa i 20g śmietanki 36%
+[07:00] kawa i 20g śmietanki 36%
+[10:00] kfc: małe frytki, hotwings 6szt
+[16:00] kfc: małe frytki, hotwings 6szt
+[16:30] kawa i 20g śmietanki 36%
+[18:00] chałwa (węglowodany 48%, miazga sezamowa 50%) 100g
+[19:00] sympramol
+[20:00] deprexolet - mianseryna 10mg
+[20:30] cola (cukier 10g na 100ml) 500ml
+[21:00] melatonina 1mg
+[21:00] włoskie 70g, kefir 400g
+[22:00] paprykarz  puszka 330g
+
+27pt
+[01:30] obudzenie
+[06:00] ser żółty 80g
+[06:00] sympramol
+[07:30] drzemka
+[10:00] obudzenie
+[10:30] wstanie
+[10:45] kawa i 20g śmietanki 36%
+[11:00] kawa i 20g śmietanki 36%
+[13:00] sympramol, zakwas buraczany 130g
+[13:00] jajka L 3szt, oliwa 2łyżki
+[14:00] oliwa 25g, fasola biała z puszki (węglowodany 12% netto) 120g, sos ze słoika (węglowodany razem z błonnikiem 14%) 80g, olej 25g, pół cebuli
+[16:00] cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, witamina C, witamina B
+[17:00] sympramol
+[18:00] omega3, witamina D, deprexolet - mianseryna 10mg
+[18:00] tuńczyk w sosie własnym ryba 55g, olej 40g
+[18:30] melatonina 1mg
+[19:30] wloskie 40g, ziemne 30g, kefir 300g
+
+26cz
+[05:30] obudzenie, sympramol
+[07:30] drzemka
+[09:00] obudzenie
+[09:30] wstanie
+[09:45] kawa i 20g śmietanki 36%
+[10:00] kawa i 20g śmietanki 36%
+[11:00] sympramol, witamina B, witamina C, cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody
+[13:00] kfc: hotwings 6szt, małe frytki
+[15:00] jabłka 3szt
+[16:30] sympramol
+[18:30] śledź w sosie pomidorowym z puszki - ryba 100g
+[18:30] deprexolet - mianseryna 10mg
+[19:00] melatonina 1mg
+[19:00] wątróbka 90g, olej 33g, oliwa 22g, kiszona 70g, pół cebuli
+[19:30] wloskie 40g, ziemne 30g, kefir 300g
+
+25sr
+[06:15] obudzenie, sympramol
+[08:00] wstanie
+[08:15] kawa i 20g śmietanki 36%
+[08:30] kawa i 20g śmietanki 36%
+[09:00] cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, witamina B, witamina C
+[10:00] sympramol
+[15:00] marcepan (węglowodany 50%) 75g, chałwa (węglowodany 50%) 100g
+[17:00] zakwas buraczany 130g, sympramol
+[18:00] deprexolet - mianseryna 10mg
+[18:00] śledź wędzony 160g
+[20:00] melatonina 1mg
+[20:00] olej 50g, schab 200g, sos meksykański (węglowodany 14%) 150g
+[20:30] kefir 240g
+[22:00] czekolada z całymi orzechami laskowymi Milka (węglowodany 50%) 100g
+
+24wt
 [06:00] obudzenie, sympramol
 [07:30] drzemka
 [08:30] obudzenie
 [09:00] wstanie
+[09:15] kawa i 20g śmietanki 36%
+[09:30] kawa i 20g śmietanki 36%
+[12:00] cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, witamina B, sympramol, witamina C, zakwas buraczany 130g, witamina K, witamina D, omega3
+[12:00] wątróbka 60g, smalec 20g, kiszona 90g, kawałek cebuli
+[13:00] miód 13g
+[17:00] sympramol
+[17:30] jajka L 3szt oliwa 3łyżki
+[18:00] deprexolet - mianseryna 10mg
+[18:00] schab 222g, olej 80g, wywar 100g, buraczki ze słoika 150g, fasola biała z puszki 120g
+[18:30] melatonina 1mg
+[19:30] kefir 300g
 
 23pn
 [05:30] obudzenie, sympramol
@@ -15,7 +101,7 @@
 [16:30] sympramol
 [17:00] wątróbka 90g, kiszona 90g, olej 30g, oliwa 15g
 [17:30] deprexolet - mianseryna 10mg
-[17:30] schab gotowany 300, oliwa 30, olej 30, sos słodko kwaśny 100
+[17:30] schab gotowany 300g, oliwa 30g, olej 30g, sos słodko kwaśny 100g
 [18:30] kefir 300g
 [20:30] melatonina 1mg
 [20:30] schab gotowany 50g, kefir 300g

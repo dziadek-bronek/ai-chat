@@ -1,3 +1,204 @@
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto skorygowany raport dla dnia 28 listopada, uwzględniający podany wysoki wydatek energetyczny oraz ekspozycję na niską temperaturę:
+
+### 28 listopada, sobota (Raport Skorygowany)
+
+* **[06:15]** Obudzenie się
+* **[06:15]** Zażycie leku Sympramol
+* **[06:30]** Wstanie z łóżka
+* **[06:45]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[07:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[10:00]** Posiłek: KFC Hot Wings 6 sztuk, małe frytki (Węglowodany netto: 43.0g, Kilokalorie: 680 kcal, Białko: 30.0g)
+* **[10:30]** Aktywność fizyczna i ekspozycja na chłód: łącznie 9–10h na mrozie (1–4°C), w tym 2h pracy w ogródku oraz 4h jazdy na rowerze elektrycznym (dystans ok. 55 km)
+* **[16:00]** Posiłek: KFC Hot Wings 6 sztuk, małe frytki (Węglowodany netto: 43.0g, Kilokalorie: 680 kcal, Białko: 30.0g)
+* **[16:30]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[18:00]** Posiłek: chałwa 100g (Węglowodany netto: 48.0g, Kilokalorie: 520 kcal, Białko: 12.0g)
+* **[19:00]** Zażycie leku Sympramol
+* **[20:00]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[20:30]** Napój/Posiłek: Cola z cukrem 500ml (Węglowodany netto: 50.0g, Kilokalorie: 200 kcal, Białko: 0.0g)
+* **[21:00]** Zażycie melatoniny 1mg
+* **[21:00]** Posiłek: orzechy włoskie 70g, kefir domowy 400g (Węglowodany netto: 16.9g, Kilokalorie: 618 kcal, Białko: 23.8g)
+* **[22:00]** Posiłek: paprykarz z puszki 330g (Węglowodany netto: 29.7g, Kilokalorie: 430 kcal, Białko: 16.5g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 232.1 g
+* **Suma kalorii:** 3356 kcal
+* **Suma białka:** 113.8 g
+
+* **Ocena wpływu na lipidogram:** Zły
+  *Komentarz:* Znaczny pobór cukrów prostych i tłuszczów przetworzonych niekorzystnie wpływa na profil lipidowy, choć duży wydatek energetyczny na zimnie częściowo przyspieszył utylizację krążących kwasów tłuszczowych.
+* **Ketoza:** Spożycie 232 g węglowodanów netto spowodowało wyłączenie ketozy, jednak długotrwały wysiłek i termogeneza na mrozie znacznie przyspieszą spalenie glikogenu, ułatwiając szybszy powrót do ketogenezy (w ciągu ok. 24–36 h).
+* **Sarkopenia:** Podaż białka wynosząca 113.8 g (ok. 1.3 g/kg masy ciała) w połączeniu z intensywnym bodźcem ruchowym skutecznie chroni tkankę mięśniową i przeciwdziała sarkopenii.
+* **Okno czasowe posiłków stałych:** 10:00 – 22:00
+
+Czekam na dane dotyczące kolejnych dni.
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 27 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 27 listopada, piątek
+
+* **[01:30]** Obudzenie się
+* **[06:00]** Zażycie leku Sympramol
+* **[06:00]** Posiłek: ser żółty 80g (Węglowodany netto: 0.4g, Kilokalorie: 280 kcal, Białko: 20.0g)
+* **[07:30]** Drzemka
+* **[10:00]** Obudzenie się
+* **[10:30]** Wstanie z łóżka
+* **[10:45]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[11:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[13:00]** Zażycie leku Sympramol oraz wypicie zakwasu buraczanego 130g
+* **[13:00]** Posiłek: jajka kurze klasy L 3 sztuki, oliwa z oliwek 2 łyżki (20g) (Węglowodany netto: 1.0g, Kilokalorie: 397 kcal, Białko: 18.5g)
+* **[14:00]** Posiłek: fasola biała z puszki 120g, sos ze słoika 80g, pół cebuli (50g), oliwa z oliwek 25g, olej rzepakowy 25g (Węglowodany netto: 25.4g, Kilokalorie: 602 kcal, Białko: 8.6g)
+* **[16:00]** Wypicie wody z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g) oraz suplementacja: witamina C, witamina B
+* **[17:00]** Zażycie leku Sympramol
+* **[18:00]** Suplementacja: Omega-3, witamina D oraz zażycie leku Deprexolet (mianseryna 10mg)
+* **[18:00]** Posiłek: tuńczyk w sosie własnym (ryba 55g), olej rzepakowy 40g (Węglowodany netto: 0.0g, Kilokalorie: 419 kcal, Białko: 13.0g)
+* **[18:30]** Zażycie melatoniny 1mg
+* **[19:30]** Posiłek: orzechy włoskie 40g, orzechy ziemne 30g, kefir domowy 300g (Węglowodany netto: 14.2g, Kilokalorie: 550 kcal, Białko: 23.4g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 42.0 g
+* **Suma kalorii:** 2400 kcal
+* **Suma białka:** 84.5 g
+
+* **Ocena wpływu na lipidogram:** Dobry
+  *Komentarz:* Obecność zdrowych tłuszczów z oliwy, orzechów i tuńczyka (omega-3) przy ponownym ograniczeniu węglowodanów sprzyja poprawie parametrów lipidowych.
+* **Ketoza:** Obniżenie podaży węglowodanów netto do poziomu ok. 42 g pozwala na ponowną intensyfikację ketogenezy i stopniowy powrót do stanu ketozy po wcześniejszych odstępstwach.
+* **Sarkopenia:** Dobowa podaż białka wynosząca 84.5 g (ok. 0.96 g/kg masy ciała) znajduje się poniżej wartości optymalnych i wymaga zwiększenia w celu ochrony masy mięśniowej.
+* **Okno czasowe posiłków stałych:** 06:00 – 19:30
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 26 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 26 listopada, czwartek
+
+* **[05:30]** Obudzenie się
+* **[05:30]** Zażycie leku Sympramol
+* **[07:30]** Drzemka
+* **[09:00]** Ponowne obudzenie się
+* **[09:30]** Wstanie z łóżka
+* **[09:45]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[10:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[11:00]** Zażycie leku Sympramol, suplementacja: witamina B, witamina C oraz wypicie wody z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g)
+* **[13:00]** Posiłek: KFC Hot Wings 6 sztuk, małe frytki (Węglowodany netto: 43.0g, Kilokalorie: 680 kcal, Białko: 30.0g)
+* **[15:00]** Posiłek: jabłka 3 sztuki (Węglowodany netto: 40.0g, Kilokalorie: 182 kcal, Białko: 0.9g)
+* **[16:30]** Zażycie leku Sympramol
+* **[18:30]** Posiłek: śledź w sosie pomidorowym z puszki (ryba 100g z sosem) (Węglowodany netto: 4.5g, Kilokalorie: 175 kcal, Białko: 16.0g)
+* **[18:30]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[19:00]** Zażycie melatoniny 1mg
+* **[19:00]** Posiłek: wątróbka drobiowa 90g, kapusta kiszona 70g, pół cebuli (40g), olej rzepakowy 33g, oliwa z oliwek 22g (Węglowodany netto: 7.0g, Kilokalorie: 645 kcal, Białko: 19.0g)
+* **[19:30]** Posiłek: orzechy włoskie 40g, orzechy ziemne 30g, kefir domowy 300g (Węglowodany netto: 14.2g, Kilokalorie: 550 kcal, Białko: 23.7g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 109.7 g
+* **Suma kalorii:** 2388 kcal
+* **Suma białka:** 90.6 g
+
+* **Ocena wpływu na lipidogram:** Zły
+  *Komentarz:* Spożycie panierowanych potraw i frytek głęboko smażonych z połączeniem znacznej podaży cukrów z owoców sprzyja podwyższeniu poziomu trójglicerydów i frakcji VLDL.
+* **Ketoza:** Wysoka podaż węglowodanów netto (ok. 110 g) po wczorajszym przekroczeniu progu uniemożliwiła powrót do ketogenezy, podtrzymując metabolizm oparty na glukozie.
+* **Sarkopenia:** Podaż białka na poziomie ok. 90.6 g (ok. 1.03 g/kg masy ciała) stanowi niezbędne minimum wymagane do podtrzymania bilansu azotowego i ochrony przed sarkopenią.
+* **Okno czasowe posiłków stałych:** 13:00 – 19:30
+
+Czekam na dane dotyczące kolejnych dni.
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 25 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 25 listopada, środa
+
+* **[06:15]** Obudzenie się
+* **[06:15]** Zażycie leku Sympramol
+* **[08:00]** Wstanie z łóżka
+* **[08:15]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[08:30]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[09:00]** Wypicie wody z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g) oraz suplementacja: witamina B, witamina C
+* **[10:00]** Zażycie leku Sympramol
+* **[15:00]** Posiłek: marcepan 75g, chałwa 100g (Węglowodany netto: 87.5g, Kilokalorie: 860 kcal, Białko: 16.5g)
+* **[17:00]** Wypicie zakwasu buraczanego 130g
+* **[17:00]** Zażycie leku Sympramol
+* **[18:00]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[18:00]** Posiłek: śledź wędzony 160g (Węglowodany netto: 0.0g, Kilokalorie: 349 kcal, Białko: 33.6g)
+* **[20:00]** Zażycie melatoniny 1mg
+* **[20:00]** Posiłek: schab gotowany 200g, sos meksykański 150g, olej rzepakowy 50g (Węglowodany netto: 21.0g, Kilokalorie: 803 kcal, Białko: 43.5g)
+* **[20:30]** Posiłek: kefir domowy 240g (Węglowodany netto: 7.2g, Kilokalorie: 96 kcal, Białko: 7.9g)
+* **[22:00]** Posiłek: czekolada z całymi orzechami laskowymi Milka 100g (Węglowodany netto: 50.0g, Kilokalorie: 550 kcal, Białko: 7.5g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 166.7 g
+* **Suma kalorii:** 2810 kcal
+* **Suma białka:** 110.0 g
+
+* **Ocena wpływu na lipidogram:** Bardzo zły
+  *Komentarz:* Bardzo wysoka podaż cukrów prostych ze słodyczy w połączeniu ze znaczną ilością tłuszczów wywołuje silną gwałtowną syntezę trójglicerydów w wątrobie i niekorzystnie zaburza profil lipidowy.
+* **Ketoza:** Spożycie blisko 167 g węglowodanów netto doprowadziło do całkowitego wyłączenia stanu ketozy, a powrót do ketogenezy wymagać będzie około 24–48 godzin ścisłego rygoru węglowodanowego.
+* **Sarkopenia:** Dobowa podaż białka na poziomie 110 g (ok. 1.25 g/kg masy ciała) jest w pełni wystarczająca, aby chronić tkankę mięśniową przed katabolizmem.
+* **Okno czasowe posiłków stałych:** 15:00 – 22:00
+
+Czekam na dane dotyczące kolejnych dni.
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 24 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 24 listopada, wtorek
+
+* **[06:00]** Obudzenie się
+* **[06:00]** Zażycie leku Sympramol
+* **[07:30]** Drzemka
+* **[08:30]** Obudzenie się
+* **[09:00]** Wstanie z łóżka
+* **[09:15]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[09:30]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[12:00]** Wypicie zakwasu buraczanego 130g z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g)
+* **[12:00]** Zażycie leku Sympramol oraz suplementacja: witamina B, witamina C, witamina K, witamina D, Omega-3
+* **[12:00]** Posiłek: wątróbka drobiowa 60g, smalec 20g, kapusta kiszona 90g, kawałek cebuli (20g) (Węglowodany netto: 2.1g, Kilokalorie: 310 kcal, Białko: 11.6g)
+* **[13:00]** Posiłek: miód 13g (Węglowodany netto: 10.5g, Kilokalorie: 42 kcal, Białko: 0.0g)
+* **[17:00]** Zażycie leku Sympramol
+* **[17:30]** Posiłek: jajka kurze klasy L 3 sztuki, oliwa z oliwek 3 łyżeki (30g) (Węglowodany netto: 1.0g, Kilokalorie: 484 kcal, Białko: 18.5g)
+* **[18:00]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[18:00]** Posiłek: schab gotowany 222g, wywar z gotowania 100g, olej rzepakowy 80g, buraczki ze słoika 150g, fasola biała z puszki 120g (po odjęciu błonnika) (Węglowodany netto: 20.3g, Kilokalorie: 1290 kcal, Białko: 54.0g)
+* **[18:30]** Zażycie melatoniny 1mg
+* **[19:30]** Posiłek: kefir domowy 300g (Węglowodany netto: 9.0g, Kilokalorie: 120 kcal, Białko: 9.9g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 43.9 g
+* **Suma kalorii:** 2398 kcal
+* **Suma białka:** 95.0 g
+
+* **Ocena wpływu na lipidogram:** Neutralny
+  *Komentarz:* Spożycie obfitej porcji oleju i smalcu w połączeniu ze źródłami cukrów (miód, buraczki) jest częściowo neutralizowane przez błonnik z fasoli i warzyw.
+* **Ketoza:** Podanie cukrów prostych z miodu oraz buraczków wywołało przejściowe wyrównanie glikemii i chwilowe spowolnienie produkcji ketonów, bez trwałego wyłączenia ketozy.
+* **Sarkopenia:** Dobowa podaż białka wynosząca 95 g (ok. 1.08 g/kg masy ciała) mieści się na poziomie wystarczającym do podtrzymania syntezy mięśniowej i zapobiegania sarkopenii.
+* **Okno czasowe posiłków stałych:** 12:00 – 19:30
+
+Czekam na dane dotyczące kolejnych dni.
+========================================
+
 ========================================
 
 === GEMINI gemini-3.6-flash ===
