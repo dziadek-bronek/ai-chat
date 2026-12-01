@@ -1,3 +1,79 @@
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 30 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 30 listopada, poniedziałek
+
+* **[07:00]** Obudzenie się
+* **[07:00]** Zażycie leku Sympramol
+* **[07:15]** Wstanie z łóżka
+* **[07:45]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[08:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[10:30]** Wypicie wody z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g), suplementacja: witamina C, witamina B oraz zażycie leku Sympramol
+* **[12:30]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[13:00]** Posiłek: śledź w sosie pomidorowym z puszki (100g ryby z sosem), olej rzepakowy 20g (Węglowodany netto: 4.5g, Kilokalorie: 351 kcal, Białko: 16.0g)
+* **[14:00]** Posiłek: wątróbka drobiowa 100g, olej rzepakowy 30g (Węglowodany netto: 4.0g, Kilokalorie: 384 kcal, Białko: 19.0g)
+* **[16:00]** Posiłek: fasola biała z puszki 80g (po odjęciu błonnika), sos ze słoika 100g, oliwa z oliwek 20g, olej rzepakowy 20g (Węglowodany netto: 18.0g, Kilokalorie: 472 kcal, Białko: 6.3g)
+* **[18:00]** Zażycie leku Sympramol
+* **[18:30]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[19:00]** Zażycie melatoniny 1mg
+* **[19:30]** Posiłek: orzechy włoskie 40g, orzechy ziemne 40g, kefir domowy 400g (Węglowodany netto: 19.6g, Kilokalorie: 656 kcal, Białko: 29.6g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 47.6 g
+* **Suma kalorii:** 2091 kcal
+* **Suma białka:** 72.4 g
+
+* **Ocena wpływu na lipidogram:** Dobry
+  *Komentarz:* Znaczny udział zdrowych kwasów tłuszczowych z orzechów, ryb oraz oliwy przy ponownym ograniczeniu cukrów sprzyja poprawie parametrów lipidowych.
+* **Ketoza:** Podaż węglowodanów netto na poziomie poniżej 48 g pozwala na sprawny ponowny powrót do ketogenezy po wcześniejszych odstępstwach.
+* **Sarkopenia:** Niska podaż białka wynosząca 72.4 g (ok. 0.82 g/kg masy ciała) jest niewystarczająca do optymalnego zapobiegania utracie masy mięśniowej.
+* **Okno czasowe posiłków stałych:** 13:00 – 19:30
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia 29 listopada, sporządzony ściśle według wytyczonych zasad:
+
+### 29 listopada, niedziela
+
+* **[05:00]** Obudzenie się
+* **[05:00]** Zażycie leku Sympramol
+* **[05:00]** Posiłek: banany 2 sztuki, chałwa 100g (Węglowodany netto: 93.0g, Kilokalorie: 730 kcal, Białko: 14.6g)
+* **[06:00]** Drzemka
+* **[09:00]** Obudzenie się
+* **[10:00]** Wstanie z łóżka
+* **[10:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[10:30]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[12:00]** Zażycie leku Sympramol
+* **[13:00]** Suplementacja: witamina D, witamina K, Omega-3
+* **[13:00]** Posiłek: wątróbka drobiowa 80g, kapusta kiszona 80g, olej rzepakowy 40g (Węglowodany netto: 4.2g, Kilokalorie: 475 kcal, Białko: 15.3g)
+* **[15:00]** Wypicie kawy z 20g śmietanki 36% (Węglowodany netto: 0.5g, Kilokalorie: 76 kcal, Białko: 0.5g)
+* **[16:00]** Wypicie wody z cytrynianem magnezu (1.5g) i cytrynianem potasu (1.5g), suplementacja: witamina C, witamina B oraz zażycie leku Sympramol
+* **[16:00]** Posiłek: fasola biała z puszki 80g (po odjęciu błonnika), sos meksykański 80g, olej rzepakowy 15g, oliwa z oliwek 20g (Węglowodany netto: 18.2g, Kilokalorie: 420 kcal, Białko: 5.8g)
+* **[17:30]** Zażycie leku Deprexolet (mianseryna 10mg)
+* **[18:00]** Posiłek: awokado 1 sztuka (Węglowodany netto: 3.0g, Kilokalorie: 240 kcal, Białko: 3.0g)
+* **[19:00]** Posiłek: jajka kurze klasy L 3 sztuki (Węglowodany netto: 1.0g, Kilokalorie: 220 kcal, Białko: 18.5g)
+* **[20:00]** Zażycie melatoniny 1mg
+* **[20:30]** Posiłek: orzechy włoskie 40g, orzechy ziemne 30g, kefir domowy 400g (Węglowodany netto: 17.8g, Kilokalorie: 592 kcal, Białko: 27.0g)
+
+---
+
+### Podsumowanie dnia:
+* **Suma węglowodanów netto:** 138.7 g
+* **Suma kalorii:** 2905 kcal
+* **Suma białka:** 85.7 g
+
+* **Ocena wpływu na lipidogram:** Zły
+  *Komentarz:* Podaż znacznej ilości cukrów prostych z bananów i chałwy w połączeniu z tłuszczami w ciągu dnia sprzyja nasileniu syntezy trójglicerydów w wątrobie.
+* **Ketoza:** Spożycie blisko 139 g węglowodanów netto podtrzymało stan wyłączenia ketozy po poprzednim dniu, a ponowne wejście w ketogenezę wymaga kolejnych 24–48 godzin niskiej podaży węglowodanów.
+* **Sarkopenia:** Łączna podaż białka wynosząca 85.7 g (ok. 0.97 g/kg masy ciała) znajduje się poniżej optymalnego progu i nie zapewnia pełnej ochrony przed sarkopenią.
+* **Okno czasowe posiłków stałych:** 05:00 – 20:30
+========================================
 
 ========================================
 

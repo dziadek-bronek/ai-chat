@@ -1,7 +1,11 @@
+30pn
+JL(07); W(0715); F(0745); F(08); MPCQL(1030); F(1230); & śledź w sosie pomidorowym w puszce - 100g ryby, olej 20g & (13); & wątróbka 100g, olej 30g & (14);
+& fasola z puszki 80g, sos ze słoika  100g, oliwa 20, olej 20g & (16); L(18); X(1830); H(19); & włoskie 40g, ziemne 40g, kefir 400g & (1930);
+                                                                                                                                                                                                                                  
 29n
-JL(05);
-& banany 2szt, chałwa (węglowodany 48%, miazga sezamowa 50%) 100g & (05); & drzemka & (06); J(09); WF(10);
-
+JL(05); & banany 2szt, chałwa (węglowodany 48%, miazga sezamowa 50%) 100g &(05); & drzemka & (06); J(09); WF(10); F(1030); L(12); DKG(13);& wątróbka 80g, olej 40g, kiszona 80g & (13); F(15); MPCQL(16);
+& fasola z puszki 80g, sos meksykański z słoika 80g, olej 15g, oliwa 20g & (16); X(1730); & awokado 1szt & (18); & jajka L 3szt & (19); H(20); & włoskie 40g, ziemne 30g, kefir 400g & (2030);
+                                                                                                                                                                                                                                   
 28so
 JL(0615); W(0630); F(0645); F(07); & kfc: małe frytki, hotwings 6szt & (10); & kfc: małe frytki, hotwings 6szt & (16); F(1630); & chałwa (węglowodany 48%, miazga sezamowa 50%) 100g & (18);
 L(19); X(20); & cola (cukier 10g na 100ml) 500ml & (2030); H(21); & włoskie 70g, kefir 400g & (21); & paprykarz  puszka 330g & (22);
