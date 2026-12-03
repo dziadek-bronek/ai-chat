@@ -10,7 +10,7 @@ DICTIONARY = {
     "M": "cytrynian magnezu 1.5g w 40g wody",
     "P": "cytrynian potasu 1.5g w 40g wody",
     "N": "żel z ugotowanego siemienia lnianego",
-    "F": "kawa i 20g śmietanki 36%",
+    "F": "kawa i 15g śmietanki 36%",
     "Z": "zakwas buraczany 130g",
     "R": "kreatyna",
     "G": "omega3",
