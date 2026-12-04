@@ -1,5 +1,80 @@
 ========================================
 
+=== GEMINI gemini-3.6-flash ===
+Wyliczenie bilansu glikogenu i czasu powrotu do ketozy w oparciu o założone parametry:
+
+### 1. Założenia wyjściowe
+* **Czas rozpoczęcia wyliczenia:** 03.12 (czwartek), godz. 21:00.
+* **Stałe tempo spalania glukozy:** 7 g/godzinę.
+* **Wysycenie glikogenu wątrobowego (po 3 dniach ładowania):** 120 g (maksymalna pojemność rezerwuaru wątrobowego).
+* **Pozostała pula glukozy we krwi/jelitach po posiłkach z 03.12:** ~20 g.
+* **Pula glukozy do zutylizowania na start (03.12, 21:00):** 140 g.
+* **Dodatkowa podaż węglowodanów netto w ciągu dnia 04.12 (piątek):** 40 g.
+* **Łączna pula glukozy do utylizacji:** 140 g + 40 g = **180 g**.
+
+---
+
+### 2. Wyliczenie czasowe utylizacji glukozy
+
+* **Całkowity czas potrzebny na spalenie puli 180 g:**
+  $$180 \text{ g} \div 7 \text{ g/h} = 25,71 \text{ godziny} = 25 \text{ godzin } 43 \text{ minuty}$$
+
+* **Harmonogram czyszczenia glikogenu:**
+  * **03.12, godz. 21:00** – start utylizacji (stan puli: 180 g z uwzględnieniem 40 g z dnia następnego).
+  * **04.12, godz. 07:00 (po 10h):** spalone 70 g $\rightarrow$ pozostało 110 g.
+  * **04.12, godz. 17:00 (po 20h):** spalone 140 g $\rightarrow$ pozostało 40 g.
+  * **04.12, godz. 22:43 (po 25h 43m):** spalone 180 g $\rightarrow$ **poziom glikogenu wątrobowego spada do progu krytycznego (<15 g)**.
+
+---
+
+### 3. Chronologia powrotu do ketozy
+
+* **04.12 (piątek), godz. 22:43:** Całkowite wyczyszczenie puli glukozy/glikogenu wątrobowego.
+* **04.12 (piątek), godz. 23:00 – 05.12 (sobota), godz. 02:00:** Rozpoczęcie wątrobowej ketogenezy z kwasów tłuszczowych.
+* **05.12 (sobota), godz. 07:00 – 08:00:** Wejście w fizjologiczną ketozę bazową (stężenie BHB we krwi ~0,5 mmol/L).
+* **05.12 (sobota), po podaniu oleju MCT C8:** Wzrost stężenia BHB o dodatkowe 0,5–1,5 mmol/L w ciągu 30–60 minut od spożycia.
+========================================
+
+========================================
+
+=== GEMINI gemini-3.6-flash ===
+Oto raport dla dnia **02 grudnia (środa)**.
+
+### RAPORT – 02 grudnia (środa)
+
+* **[05:30]** Sympramol
+* **[08:00]** Obudzenie się
+* **[08:30]** Wstanie
+* **[08:30]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[08:45]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[09:30]** Fasola z puszki 80g, sos ze słoika 100g, olej 30g, Omega-3, Witamina D, Witamina K *(Węglowodany netto: 14.0g, Kilokalorie: 379 kcal, Białko: 5.5g)*
+* **[11:00]** Cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, Witamina B, Witamina C, Sympramol
+* **[16:00]** KFC: małe frytki, hot wings 6 szt. *(Węglowodany netto: 39.0g, Kilokalorie: 710 kcal, Białko: 30.0g)*
+* **[17:00]** Chałwa 100g, czekolada 20g, ciasto jabłecznik domowy 150g *(Węglowodany netto: 105.0g, Kilokalorie: 1010 kcal, Białko: 17.5g)*
+* **[19:00]** Camembert 120g, grahamka z Biedronki 70g, Sympramol *(Węglowodany netto: 32.5g, Kilokalorie: 540 kcal, Białko: 30.5g)*
+* **[21:00]** Deprexolet (mianseryna 10mg)
+* **[21:30]** Masło 30g, ser żółty 70g, grahamka 70g *(Węglowodany netto: 32.3g, Kilokalorie: 650 kcal, Białko: 24.7g)*
+* **[22:30]** Melatonina 1mg
+* **[22:30]** Kefir 500g *(Węglowodany netto: 20.0g, Kilokalorie: 250 kcal, Białko: 17.0g)*
+
+---
+
+### PODSUMOWANIE DNIA – 02 grudnia (środa)
+
+* **Suma węglowodanów netto:** 243.4 g
+* **Suma kalorii:** 3651 kcal
+* **Suma białka:** 125.8 g
+* **Ocena wpływu na lipidogram:** Bardzo zły
+  * *Komentarz:* Podaż ponad 240g węglowodanów w połączeniu z bardzo dużą nadwyżką kaloryczną oraz obecnością potraw smażonych uderza bezpośrednio w metabolizm trójglicerydów i niszczy profil lipidowy.
+* **Komentarz o ketozie:** Bardzo wysoka ilość węglowodanów całkowicie wyłączyła organizm ze stanu ketozy, a powrót do spalania tłuszczu po dwóch takich dniach zajmie co najmniej 3 do 4 dni ścisłej diety keto.
+* **Komentarz o białku i sarkopenii:** Podaż białka na poziomie ok. 126g (ok. 1.43g/kg masy ciała) jest wystarczająca, by w ten dzień skutecznie chronić masę mięśniową przed resyntezą i opóźniać procesy sarkopeniczne.
+* **Okno czasowe posiłków stałych:** 09:30 – 22:30
+
+Czekam na kolejne dni!
+========================================
+
+========================================
+
 === GEMINI gemini-3.5-flash-lite ===
 Oto raport dla dnia **01 grudnia (wtorek)**.
 

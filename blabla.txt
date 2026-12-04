@@ -1,3 +1,10 @@
+04pt
+JL(06); W(0815); F(0830); F(0845); MPCQ(10); & wątróbka 80g, kiszona 65g, olej 10g & (10);
+
+03cz
+JL(07); WF(0830); F(0845); MPCQ(11); Z(1145); & jajka L 3szt, oliwa 3łyżki & (13); DKGT(13); & chałwa 100g & (1630); L(1730);
+& polędwica łososiowa 170g, masło 30g, grahamka 75g, kefir 400g & (18); H(2030); & włoskie 40g & (21);
+
 02sr
 L(0530); J(08); W(0830); F(0830);
 F(0845); & fasola z puszki 80g, sos ze słoika 100g, olej 30g & (0930); GDK(0930); MPQCL(11); & kfc: małe frytki, hotwings 6szt & (16);
