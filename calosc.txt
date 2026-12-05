@@ -1,38 +1,76 @@
 ========================================
 
-=== GEMINI gemini-3.6-flash ===
-Wyliczenie bilansu glikogenu i czasu powrotu do ketozy w oparciu o założone parametry:
+=== GEMINI gemini-3.7-flash ===
+Oto raport dla dnia **04 grudnia (piątek)**.
 
-### 1. Założenia wyjściowe
-* **Czas rozpoczęcia wyliczenia:** 03.12 (czwartek), godz. 21:00.
-* **Stałe tempo spalania glukozy:** 7 g/godzinę.
-* **Wysycenie glikogenu wątrobowego (po 3 dniach ładowania):** 120 g (maksymalna pojemność rezerwuaru wątrobowego).
-* **Pozostała pula glukozy we krwi/jelitach po posiłkach z 03.12:** ~20 g.
-* **Pula glukozy do zutylizowania na start (03.12, 21:00):** 140 g.
-* **Dodatkowa podaż węglowodanów netto w ciągu dnia 04.12 (piątek):** 40 g.
-* **Łączna pula glukozy do utylizacji:** 140 g + 40 g = **180 g**.
+### RAPORT – 04 grudnia (piątek)
 
----
-
-### 2. Wyliczenie czasowe utylizacji glukozy
-
-* **Całkowity czas potrzebny na spalenie puli 180 g:**
-  $$180 \text{ g} \div 7 \text{ g/h} = 25,71 \text{ godziny} = 25 \text{ godzin } 43 \text{ minuty}$$
-
-* **Harmonogram czyszczenia glikogenu:**
-  * **03.12, godz. 21:00** – start utylizacji (stan puli: 180 g z uwzględnieniem 40 g z dnia następnego).
-  * **04.12, godz. 07:00 (po 10h):** spalone 70 g $\rightarrow$ pozostało 110 g.
-  * **04.12, godz. 17:00 (po 20h):** spalone 140 g $\rightarrow$ pozostało 40 g.
-  * **04.12, godz. 22:43 (po 25h 43m):** spalone 180 g $\rightarrow$ **poziom glikogenu wątrobowego spada do progu krytycznego (<15 g)**.
+* **[06:00]** Sympramol, obudzenie się
+* **[08:15]** Wstanie
+* **[08:30]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[08:45]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[10:00]** Cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, Witamina C, Witamina B
+* **[10:00]** Kapusta kiszona 65g, olej 10g, wątróbka 80g, smalec 10g *(Węglowodany netto: 1.7g, Kilokalorie: 300 kcal, Białko: 16.6g)*
+* **[12:00]** Szprot w oleju puszka 110g (ryba 77g ze zjedzoną zalewą), Witamina D, Witamina K *(Węglowodany netto: 0.0g, Kilokalorie: 380 kcal, Białko: 15.0g)*
+* **[13:00]** Sympramol
+* **[15:00]** Zakwas buraczany 130g, fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni 30g, ser żółty 50g, masło 20g *(Węglowodany netto: 25.0g, Kilokalorie: 870 kcal, Białko: 21.1g)*
+* **[18:00]** Sympramol
+* **[19:00]** Deprexolet (mianseryna 10mg)
+* **[19:00]** Orzechy włoskie 40g *(Węglowodany netto: 2.8g, Kilokalorie: 261 kcal, Białko: 6.1g)*
+* **[20:00]** Melatonina 1mg
+* **[20:00]** Kefir 300g *(Węglowodany netto: 12.0g, Kilokalorie: 150 kcal, Białko: 10.2g)*
+* **[21:00]** Orzechy ziemne 30g *(Węglowodany netto: 3.5g, Kilokalorie: 180 kcal, Białko: 7.5g)*
+* **[23:00]** Marcepan 300g *(Węglowodany netto: 160.0g, Kilokalorie: 1450 kcal, Białko: 25.0g)*
 
 ---
 
-### 3. Chronologia powrotu do ketozy
+### PODSUMOWANIE DNIA – 04 grudnia (piątek)
 
-* **04.12 (piątek), godz. 22:43:** Całkowite wyczyszczenie puli glukozy/glikogenu wątrobowego.
-* **04.12 (piątek), godz. 23:00 – 05.12 (sobota), godz. 02:00:** Rozpoczęcie wątrobowej ketogenezy z kwasów tłuszczowych.
-* **05.12 (sobota), godz. 07:00 – 08:00:** Wejście w fizjologiczną ketozę bazową (stężenie BHB we krwi ~0,5 mmol/L).
-* **05.12 (sobota), po podaniu oleju MCT C8:** Wzrost stężenia BHB o dodatkowe 0,5–1,5 mmol/L w ciągu 30–60 minut od spożycia.
+* **Suma węglowodanów netto:** 205.6 g
+* **Suma kalorii:** 3703 kcal
+* **Suma białka:** 102.1 g
+* **Ocena wpływu na lipidogram:** Bardzo zły
+  * *Komentarz:* Spożycie ponad 200g węglowodanów netto z potężną porcją cukru na noc (marcepan) w połączeniu z wysoką zawartością tłuszczu maksymalizuje syntezę trójglicerydów i frakcji VLDL w wątrobie.
+* **Komentarz o ketozie:** Kolejna wysoka dawka cukrów prostych całkowicie blokuje ketogenezę i wydłuża okres potrzebny na ponowne wejście w ketozę do około 4–5 dni ścisłej dyscypliny.
+* **Komentarz o białku i sarkopenii:** Podaż białka na poziomie ok. 102g (ok. 1.16 g/kg m.c.) jest poprawna, jednak w wieku 50 lat optymalna ochrona przed sarkopenią wymagałaby zbliżenia się do 120–130g pełnowartościowego białka na dobę.
+* **Okno czasowe posiłków stałych:** 10:00 – 23:00
+
+Czekam na kolejne dni!
+========================================
+
+========================================
+
+=== GEMINI gemini-3.7-flash ===
+Oto raport dla dnia **03 grudnia (czwartek)**.
+
+### RAPORT – 03 grudnia (czwartek)
+
+* **[07:00]** Obudzenie się, Sympramol
+* **[08:30]** Wstanie, Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[08:45]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[11:00]** Cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, Witamina C, Witamina B
+* **[11:45]** Zakwas buraczany 130g
+* **[13:00]** Jajka L 3 szt., oliwa 3 łyżki (ok. 30g), olej MCT C8 8g, Witamina D, Witamina K, Omega-3 *(Węglowodany netto: 1.2g, Kilokalorie: 558 kcal, Białko: 19.0g)*
+* **[16:30]** Chałwa 100g *(Węglowodany netto: 42.0g, Kilokalorie: 520 kcal, Białko: 12.0g)*
+* **[17:30]** Sympramol
+* **[18:00]** Polędwica wieprzowa wędzona 170g, masło 30g, grahamka 75g, kefir 400g *(Węglowodany netto: 51.5g, Kilokalorie: 795 kcal, Białko: 56.1g)*
+* **[20:30]** Melatonina 1mg
+* **[21:00]** Orzechy włoskie 40g *(Węglowodany netto: 2.8g, Kilokalorie: 262 kcal, Białko: 6.0g)*
+
+---
+
+### PODSUMOWANIE DNIA – 03 grudnia (czwartek)
+
+* **Suma węglowodanów netto:** 98.1 g
+* **Suma kalorii:** 2247 kcal
+* **Suma białka:** 93.7 g
+* **Ocena wpływu na lipidogram:** Zły
+  * *Komentarz:* Mimo dobrych tłuszczów (oliwa, MCT) obecność chałwy i pieczywa dostarcza sporą ilość węglowodanów i cukrów prostych, co w połączeniu z tłuszczem wciąż niekorzystnie wpływa na profil lipidowy.
+* **Komentarz o ketozie:** Ilość prawie 100g węglowodanów netto utrzymuje Cię poza ketozą po poprzednich dniach, uniemożliwiając powrót do stanu głębokiej ketozy mimo przyjęcia oleju MCT C8.
+* **Komentarz o białku i sarkopenii:** Podaż białka na poziomie ok. 94g (ok. 1.07g/kg m.c.) jest umiarkowana – chroni podstawowe procesy, jednak w kontekście profilaktyki sarkopenii u 50-latka optymalna byłaby wartość nieco wyższa (powyżej 105–110g).
+* **Okno czasowe posiłków stałych:** 13:00 – 21:00
+
+Czekam na kolejne dni!
 ========================================
 
 ========================================
