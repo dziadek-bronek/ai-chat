@@ -5,34 +5,35 @@ Oto raport dla dnia **04 grudnia (piątek)**.
 
 ### RAPORT – 04 grudnia (piątek)
 
-* **[06:00]** Sympramol, obudzenie się
+* **[06:00]** Obudzenie się, Sympramol
 * **[08:15]** Wstanie
 * **[08:30]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
 * **[08:45]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
 * **[10:00]** Cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, Witamina C, Witamina B
-* **[10:00]** Kapusta kiszona 65g, olej 10g, wątróbka 80g, smalec 10g *(Węglowodany netto: 1.7g, Kilokalorie: 300 kcal, Białko: 16.6g)*
-* **[12:00]** Szprot w oleju puszka 110g (ryba 77g ze zjedzoną zalewą), Witamina D, Witamina K *(Węglowodany netto: 0.0g, Kilokalorie: 380 kcal, Białko: 15.0g)*
+* **[10:00]** Kapusta kiszona 65g, olej 10g, wątróbka 80g, smalec 10g *(Węglowodany netto: 1.7g, Kilokalorie: 302 kcal, Białko: 15.7g)*
+* **[12:00]** Szprot w oleju puszka 110g (ryba 77g + zalewa olejowa), Witamina D, Witamina K *(Węglowodany netto: 0.0g, Kilokalorie: 415 kcal, Białko: 16.0g)*
 * **[13:00]** Sympramol
-* **[15:00]** Zakwas buraczany 130g, fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni 30g, ser żółty 50g, masło 20g *(Węglowodany netto: 25.0g, Kilokalorie: 870 kcal, Białko: 21.1g)*
+* **[15:00]** Zakwas buraczany 130g
+* **[15:00]** Fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni 30g, ser żółty 50g, masło 20g *(Węglowodany netto: 23.5g, Kilokalorie: 845 kcal, Białko: 20.3g)*
 * **[18:00]** Sympramol
 * **[19:00]** Deprexolet (mianseryna 10mg)
-* **[19:00]** Orzechy włoskie 40g *(Węglowodany netto: 2.8g, Kilokalorie: 261 kcal, Białko: 6.1g)*
+* **[19:00]** Orzechy włoskie 40g *(Węglowodany netto: 2.8g, Kilokalorie: 262 kcal, Białko: 6.0g)*
 * **[20:00]** Melatonina 1mg
 * **[20:00]** Kefir 300g *(Węglowodany netto: 12.0g, Kilokalorie: 150 kcal, Białko: 10.2g)*
 * **[21:00]** Orzechy ziemne 30g *(Węglowodany netto: 3.5g, Kilokalorie: 180 kcal, Białko: 7.5g)*
-* **[23:00]** Marcepan 300g *(Węglowodany netto: 160.0g, Kilokalorie: 1450 kcal, Białko: 25.0g)*
+* **[23:00]** Marcepan 225g *(Węglowodany netto: 120.0g, Kilokalorie: 1035 kcal, Białko: 19.0g)*
 
 ---
 
 ### PODSUMOWANIE DNIA – 04 grudnia (piątek)
 
-* **Suma węglowodanów netto:** 205.6 g
-* **Suma kalorii:** 3703 kcal
-* **Suma białka:** 102.1 g
+* **Suma węglowodanów netto:** 164.1 g
+* **Suma kalorii:** 3301 kcal
+* **Suma białka:** 95.3 g
 * **Ocena wpływu na lipidogram:** Bardzo zły
-  * *Komentarz:* Spożycie ponad 200g węglowodanów netto z potężną porcją cukru na noc (marcepan) w połączeniu z wysoką zawartością tłuszczu maksymalizuje syntezę trójglicerydów i frakcji VLDL w wątrobie.
-* **Komentarz o ketozie:** Kolejna wysoka dawka cukrów prostych całkowicie blokuje ketogenezę i wydłuża okres potrzebny na ponowne wejście w ketozę do około 4–5 dni ścisłej dyscypliny.
-* **Komentarz o białku i sarkopenii:** Podaż białka na poziomie ok. 102g (ok. 1.16 g/kg m.c.) jest poprawna, jednak w wieku 50 lat optymalna ochrona przed sarkopenią wymagałaby zbliżenia się do 120–130g pełnowartościowego białka na dobę.
+  * *Komentarz:* Spożycie ponad 160g węglowodanów netto, zdominowane przez olbrzymi nocny ładunek cukru z marcepanu przy dodatnim bilansie energetycznym, silnie stymuluje lipogenezę de novo i drastycznie podnosi stężenie trójglicerydów.
+* **Komentarz o ketozie:** Duża porcja cukrów prostych późnym wieczorem całkowicie zablokowała ketogenezę, odsuwając perspektywę powrotu do ketozy o kolejne 2 do 3 dni rygorystycznej diety.
+* **Komentarz o białku i sarkopenii:** Podaż białka na poziomie ok. 95g (ok. 1.08g/kg masy ciała) pokrywa minimalne zapotrzebowanie, ale dla skutecznej ochrony przed sarkopenią u mężczyzny w wieku 50 lat zaleca się wartości wyższe (110–130g).
 * **Okno czasowe posiłków stałych:** 10:00 – 23:00
 
 Czekam na kolejne dni!
