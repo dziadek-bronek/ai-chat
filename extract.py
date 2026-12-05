@@ -1,5 +1,6 @@
 import re
 import os
+import sys
 
 # Słownik z jednoznacznymi skrótami
 DICTIONARY = {
@@ -25,6 +26,25 @@ DICTIONARY = {
     "B": "cynk selen kompleks witamin B"
 }
 
+# Znacznik enteru usuniętego z bloku &...& (do liczenia numerów linii)
+JOINED = "\x00"
+
+def warn(line_no, message, fragment):
+    """Ostrzeżenia idą na stderr, więc nie trafiają do przekierowanego wyniku."""
+    print(f"OSTRZEŻENIE linia {line_no}: {message}: {fragment.strip()[:80]!r}", file=sys.stderr)
+
+def check_amps(text):
+    """Wykrywa niesparowany znak & oraz średnik wewnątrz &...&."""
+    for match in re.finditer(r'&[^&]*&', text):
+        if ";" in match.group(0):
+            line_no = text.count("\n", 0, match.start()) + 1
+            warn(line_no, "średnik wewnątrz &...& (lub brakujący znak &)", match.group(0))
+
+    if text.count("&") % 2:
+        pos = text.rfind("&")
+        line_no = text.count("\n", 0, pos) + 1
+        warn(line_no, "nieparzysta liczba znaków & (sprawdź tę lub wcześniejsze linie)", text[pos:].split("\n")[0])
+
 def clean_multiline_amps(text):
     """
     Znajduje tekst pomiędzy znakami & ... &, usuwa z niego entery
@@ -35,7 +55,7 @@ def clean_multiline_amps(text):
         content = match.group(0)
         # Usuwamy entery i białe znaki bezpośrednio do nich przylegające, zastępując spacją
         cleaned = re.sub(r'\s*\n\s*', ' ', content)
-        return cleaned
+        return cleaned + JOINED * content.count('\n')
 
     # Wzorzec szuka tekstu zaczynającego się od & i kończącego się na &
     # Używamy flagi DOTALL, aby kropka pasowała też do znaków nowej linii
@@ -51,12 +71,18 @@ def decompress_diary_from_file(file_path):
     with open(file_path, "r", encoding="utf-8") as file:
         raw_text = file.read()
 
+    check_amps(raw_text)
+
     # KROK WSTĘPNY: Czyszczenie enterów pomiędzy znakami &
     processed_text = clean_multiline_amps(raw_text)
 
     # Analiza już bezpiecznego tekstu linia po linii
+    next_line_no = 1
     for line in processed_text.splitlines():
-        stripped = line.strip()
+        # Numer linii w pliku źródłowym, także po sklejeniu bloków &...&
+        line_no = next_line_no
+        next_line_no += 1 + line.count(JOINED)
+        stripped = line.replace(JOINED, "").strip()
 
         # 1. Puste linie zachowujemy bez zmian
         if not stripped:
@@ -67,6 +93,11 @@ def decompress_diary_from_file(file_path):
         if not re.search(r'\(\d{2,4}\)', stripped):
             output_lines.append(stripped)
             continue
+
+        # Godzina bez średnika (pomijamy nawiasy wewnątrz &...&)
+        outside_amps = re.sub(r'&[^&]*&', '&&', stripped)
+        for found in re.finditer(r'\(\s*\d{2,4}\s*\)(?!\s*;)', outside_amps):
+            warn(line_no, "brak ';' po godzinie", outside_amps[:found.end()][-40:])
 
         # 3. Wyciąganie poszczególnych chunków z danej linii
         chunks = re.findall(r'[^;]+?\s*\(\s*\d{2,4}\s*\)\s*;', stripped)
@@ -84,6 +115,7 @@ def decompress_diary_from_file(file_path):
                     formatted_time = f"{time[:2]}:{time[2:]}"
                 else:
                     formatted_time = time
+                    warn(line_no, "godzina 3-cyfrowa, użyj 2 lub 4 cyfr", chunk)
 
                 # Przypadek A: Tekst wewnątrz apostrofów (&...&)
                 if body.startswith("&") and body.endswith("&"):
@@ -92,6 +124,15 @@ def decompress_diary_from_file(file_path):
 
                 # Przypadek B: Wyłącznie wielkie litery (skróty)
                 else:
+                    if "&" in body:
+                        warn(line_no, "niesparowany lub źle umieszczony znak &", chunk)
+                    else:
+                        # Nawiasy z godziną zgłasza już kontrola brakującego ';'
+                        letters = re.sub(r'\(\s*\d{2,4}\s*\)|\s', '', body)
+                        unknown = sorted(set(letters) - set(DICTIONARY))
+                        if unknown:
+                            warn(line_no, f"nieznane skróty {', '.join(unknown)}", chunk)
+
                     decoded_items = []
                     for char in body:
                         if char in DICTIONARY:
