@@ -1,3 +1,21 @@
+05so
+[07:30] obudzenie
+[08:30] wstanie, sympramol, kawa i 15g śmietanki 36%
+[08:45] kawa i 15g śmietanki 36%
+[10:00] polędwica wieprzowa wędzona (skład: 70% mięso) 170g, chleb żytni (skład 31% węglowodany netto) 50g, masło 20g
+[11:00] cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, omega3, witamina D, witamina K, witamina C, witamina B, sympramol
+[12:30] zakwas buraczany 130g, olej mct c8 8g
+[13:00] ciśnienie 122/74, tętno 67
+[16:00] cwiczenia na drabince - podciagniecia i dipy
+[17:00] szprot w oleju puszka 110g, ryba 77g, zjedzone z zalewa
+[17:30] fasola z puszki 40g, sos ze słoika 100g, olej 15g, oliwa 25g
+[18:00] sympramol
+[19:00] deprexolet - mianseryna 10mg
+[19:30] 3 jajka
+[20:00] melatonina 1mg
+[21:30] włoskie 40g, kefir 300g
+[23:00] marcepan 150g
+
 04pt
 [06:00] obudzenie, sympramol
 [08:15] wstanie
@@ -9,7 +27,7 @@
 [12:00] witamina D, witamina K
 [13:00] sympramol
 [15:00] zakwas buraczany 130g
-[15:00] fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni (w 100g chleba 31g węglowodanów netto) 30g, ser żółty 50g, masło 20g
+[15:00] fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni (węglowodany netto to 30%) 30g, ser żółty 50g, masło 20g
 [18:00] sympramol
 [19:00] deprexolet - mianseryna 10mg
 [19:00] włoskie 40g
@@ -17,6 +35,7 @@
 [20:00] kefir 300g
 [21:00] ziemne 30g
 [23:00] marcepan 225g
+
 
 03cz
 [07:00] obudzenie, sympramol
@@ -28,7 +47,7 @@
 [13:00] witamina D, witamina K, omega3, olej mct c8 8g
 [16:30] chałwa 100g
 [17:30] sympramol
-[18:00] polędwica łososiowa 170g, masło 30g, grahamka 75g, kefir 400g
+[18:00] polędwica wieprzowa wedzona 170g, masło 30g, grahamka 75g, kefir 400g
 [20:30] melatonina 1mg
 [21:00] włoskie 40g
 

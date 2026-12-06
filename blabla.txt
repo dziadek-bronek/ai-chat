@@ -1,17 +1,25 @@
+05so
+J(0730); WLF(0830); F(0845); & polędwica wieprzowa wędzona (skład: 70% mięso) 170g, chleb żytni (skład 31% węglowodany netto) 50g, masło 20g & (10);
+MPGDKCQL(11); ZT(1230); & ciśnienie 122/74, tętno 67 & (13); V(16); & szprot w oleju puszka 110g, ryba 77g, zjedzone z zalewa & (17);
+& fasola z puszki 40g, sos ze słoika 100g, olej 15g, oliwa 25g & (1730); L(18); X(19); & 3 jajka & (1930); H(20); & włoskie 40g, kefir 300g & (2130);
+& marcepan 150g & (23);
+
 04pt
-JL(06); W(0815); F(0830); F(0845); MPCQ(10); & kiszona 65g, olej 10g, wątróbka 80g, smalec 10g & (10); & szprot w oleju puszka 110g, ryba 77g, zalewę zjadłem & (12); DK(12); L(13); Z(15);
-& fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni (w 100g chleba 31g węglowodanów netto) 30g, ser żółty 50g, masło 20g & (15); L(18); X(19);
+JL(06); W(0815); F(0830); F(0845); MPCQ(10); & kiszona 65g, olej 10g, wątróbka 80g, smalec 10g & (10);
+& szprot w oleju puszka 110g, ryba 77g, zalewę zjadłem & (12); DK(12); L(13); Z(15);
+& fasola z puszki 80g, sos ze słoika 100g, olej 15g, oliwa 25g, chleb żytni (węglowodany netto to 30%) 30g, ser żółty 50g, masło 20g & (15); L(18); X(19);
 & włoskie 40g & (19); H(20); & kefir 300g & (20); & ziemne 30g & (21); & marcepan 225g & (23);
+
 
 03cz
 JL(07); WF(0830); F(0845); MPCQ(11); Z(1145); & jajka L 3szt, oliwa 3łyżki & (13); DKGT(13); & chałwa 100g & (1630); L(1730);
-& polędwica łososiowa 170g, masło 30g, grahamka 75g, kefir 400g & (18); H(2030); & włoskie 40g & (21);
+& polędwica wieprzowa wedzona 170g, masło 30g, grahamka 75g, kefir 400g & (18); H(2030); & włoskie 40g & (21);
 
 02sr
 L(0530); J(08); W(0830); F(0830);
 F(0845); & fasola z puszki 80g, sos ze słoika 100g, olej 30g & (0930); GDK(0930); MPQCL(11); & kfc: małe frytki, hotwings 6szt & (16);
-& chałwa 100g, czekolada 20g, ciasto jabłecznik domowy 150g & (17); & camembert 120, grahamka z biedronki 70g & (19); L(19); X(21); & masło 30g, ser żółty 70g grahamka 70g & (2130);
-H(2230); & kefir 500g & (2230);
+& chałwa 100g, czekolada 20g, ciasto jabłecznik domowy 150g & (17); & camembert 120, grahamka z biedronki 70g & (19); L(19); X(21);
+& masło 30g, ser żółty 70g grahamka 70g & (2130); H(2230); & kefir 500g & (2230);
 
 01wt
 LJ(0430); & drzemka & (0630); J(08); W(0815); F(0830); F(0845); F(11); L(12); & jajka L 3szt & (1230); DK(1230);

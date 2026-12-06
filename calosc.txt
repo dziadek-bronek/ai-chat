@@ -1,5 +1,45 @@
 ========================================
 
+=== GEMINI gemini-3.8-flash ===
+Oto raport dla dnia **05 grudnia (sobota)**.
+
+### RAPORT – 05 grudnia (sobota)
+
+* **[07:30]** Obudzenie się
+* **[08:30]** Wstanie, Sympramol, Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[08:45]** Kawa (czarna), 15g śmietanki 36% *(Węglowodany netto: 0.3g, Kilokalorie: 56 kcal, Białko: 0.3g)*
+* **[10:00]** Polędwica wieprzowa wędzona 170g, chleb żytni 50g, masło 20g *(Węglowodany netto: 17.5g, Kilokalorie: 480 kcal, Białko: 31.0g)*
+* **[11:00]** Cytrynian magnezu 1.5g w 40g wody, cytrynian potasu 1.5g w 40g wody, Omega-3, Witamina D, Witamina K, Witamina C, Witamina B, Sympramol
+* **[12:30]** Zakwas buraczany 130g, olej MCT C8 8g *(Węglowodany netto: 0.0g, Kilokalorie: 70 kcal, Białko: 0.0g)*
+* **[13:00]** Pomiar ciśnienia: 122/74, tętno: 67
+* **[16:00]** Ćwiczenia na drabince – podciągnięcia i dipy
+* **[17:00]** Szprot w oleju puszka 110g (ryba 77g + zalewa olejowa) *(Węglowodany netto: 0.0g, Kilokalorie: 415 kcal, Białko: 16.0g)*
+* **[17:30]** Fasola z puszki 40g, sos ze słoika 100g, olej 15g, oliwa 25g *(Węglowodany netto: 10.0g, Kilokalorie: 460 kcal, Białko: 3.5g)*
+* **[18:00]** Sympramol
+* **[19:00]** Deprexolet (mianseryna 10mg)
+* **[19:30]** 3 jajka L *(Węglowodany netto: 1.2g, Kilokalorie: 220 kcal, Białko: 19.0g)*
+* **[20:00]** Melatonina 1mg
+* **[21:30]** Orzechy włoskie 40g, kefir 300g *(Węglowodany netto: 14.8g, Kilokalorie: 412 kcal, Białko: 16.2g)*
+* **[23:00]** Marcepan 150g *(Węglowodany netto: 80.0g, Kilokalorie: 690 kcal, Białko: 12.5g)*
+
+---
+
+### PODSUMOWANIE DNIA – 05 grudnia (sobota)
+
+* **Suma węglowodanów netto:** 124.1 g
+* **Suma kalorii:** 2859 kcal
+* **Suma białka:** 98.8 g
+* **Ocena wpływu na lipidogram:** Zły
+  * *Komentarz:* Choć obecne były zdrowe tłuszcze i ryba, wysoka dawka cukrów prostych z nocnego marcepanu nasila produkcję VLDL i blokuje optymalną regulację profilu lipidowego.
+* **Komentarz o ketozie:** Spożycie ponad 120g węglowodanów netto skutecznie uniemożliwiało wejście w ketozę, a dodatek oleju MCT przy takim stężeniu glukozy nie wywołał powrotu do stanu ketozy.
+* **Komentarz o białku i sarkopenii:** Podaż białka (ok. 99g, czyli ok. 1.12g/kg masy ciała) w połączeniu z wykonanym treningiem oporowym stanowi dobry bodziec antykataboliczny, choć po wysiłku warto dążyć do co najmniej 110–120g dla pełnej optymalizacji.
+* **Okno czasowe posiłków stałych:** 10:00 – 23:00
+
+Czekam na kolejne dni!
+========================================
+
+========================================
+
 === GEMINI gemini-3.7-flash ===
 Oto raport dla dnia **04 grudnia (piątek)**.
 
